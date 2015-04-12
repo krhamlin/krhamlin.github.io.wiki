@@ -8,11 +8,14 @@ I am from Snohomish, WA where I grew up and was raised. I currently live in Chen
 * krhamlin@eagles.ewu.edu
 
 ## Education
+
 ##### Snohomish High School (2006-2010)
 * Diploma
+
 ##### Everett Community College (2010-2013)
 * Associates in Arts and Sciences
 * Associates in General Studies
+
 ##### Eastern Washington University (2013-present)
 * Working on Bachelors of Science (Pre-PT)
 
