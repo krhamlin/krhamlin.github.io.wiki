@@ -8,11 +8,25 @@ I am from Snohomish, WA where I grew up and was raised. I currently live in Chen
 * krhamlin@eagles.ewu.edu
 
 ## Education
-1. Snohomish High School
-2. Everett Community College
-3. Eastern Washington University
+1. Snohomish High School (2006-2010)
+* Diploma
+2. Everett Community College (2010-2013)
+* Associates in Arts and Sciences
+* Associates in General Studies
+3. Eastern Washington University (2013-present)
+* Working on Bachelors of Science (Pre-PT)
 
-## Experience
+## Work Experience
+* Evergreen State Fairgrounds
+** Grounds Grooming Lead (Supervisor)
+** Concert Usher
+** Passbooth Assistant
+
+* Eddie Bauer
+** Sales Associate
+** Stock Associate
+** Floorset Team
+** Trained in management
 
 ## Skill Set
 * Working with Photoshop
