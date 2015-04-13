@@ -40,4 +40,12 @@
 
 * ![New York City, New York](http://upload.wikimedia.org/wikipedia/commons/4/47/New_york_times_square-terabass.jpg)
 
-* 
+* ![Chinchilla America](https://img0.etsystatic.com/017/0/6426091/il_fullxfull.510675536_afs9.jpg)
+
+* ![Jazz Chinchilla](https://s-media-cache-ak0.pinimg.com/236x/ac/e3/e2/ace3e2afedf36538c5616e9dc217e9e0.jpg)
+
+* ![Wizard Chinchilla](https://s-media-cache-ak0.pinimg.com/236x/ce/78/cc/ce78cc89965353b2407e3bcb7b430e1a.jpg)
+
+* ![Robin Chinchilla](http://www.quirkbooks.com/sites/default/files/editor_uploads/original/chinchilla%20robin.jpg)
+
+* ![Chinchilla Love](https://withloveandchinchillas.files.wordpress.com/2013/10/chinchilla-love-jpg1.jpg?w=560)
