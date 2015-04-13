@@ -15,3 +15,33 @@
 * Classes
 2. Create a sample site with Webflow. Pick any content. Have fun. Experiment.
 3. Sumbit URL to your sample site "Built with Webflow"
+
+
+# Check In 1
+
+> Content is King. Prove it.
+
+## Why? 
+Without strong content, a design is just decoration. Without a design direction, it’s just decoration. The design complements the **content**. What sites do you visit with lackluster content but is coded well? Visitors will suffer through a bad design for good content.
+
+## Write
+Continue the `Bio & Resume` Wiki page started in class. Requirements are:
+
+* Write in Markdown syntax
+* Bio be 100+ words or more
+* Resume is complete. What would you show an employer?
+* Exclude any info you deem private, eg. phone, address, etc.
+
+* [See Example from Class](https://github.com/ewuweblab/ewuweblab.github.io/wiki/Bio-&-Resume-(Sample))
+
+## Collect
+Before the design can begin, collect: images, video, and audio to set a direction. This will become a collage/moodboard that will be formalized into a Style Guide. Ask yourself, what images, video, and audio best describes your: identity / body of work / visual style?
+
+Continue the `Collage` Wiki page started in class. Requirements are:
+
+* Write in Markdown syntax
+* Collect 5+ image [Google Image Search](https://www.google.com/imghp). Provide URLs
+* Collect 5+ videos from [YouTube](http://youtube.com). Provide URLs & also embed code
+* Collect 5+ videos from [SoundCloud](http://soundcloud.com). Provide URLs & also embed code
+
+* [See example from Class](https://github.com/ewuweblab/ewuweblab.github.io/wiki/Collage-(Sample))
