@@ -1,8 +1,6 @@
 # Bio
 I am from Snohomish, WA where I grew up and was raised. I graduated from Snohomish High School and Everett Community College where I took a wide variety of courses ranging from sciences to web development to the basics of math and English. I currently live in Cheney, WA where I go to Eastern Washington University. I am planning to graduate with a bachelor’s degree in Biology. I am a Community Advisor in the residence halls, currently as the Transfer Eastern Living Learning Community CA. [Learn more about LLC's here.](http://access.ewu.edu/housing/reshalloverview/living-learning-communities) My future career plans are to go into Student Affairs. After graduation I want to travel to more places around the world since I have been all over Europe a couple times and many places around the states.
 
-![Kyle Hamlin](https://scontent.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/1794618_10204118431495806_156750113035238257_n.jpg?oh=f405643f8e1bb75928bff725c9188096&oe=55AE3FE1)
-
 # Resume
 
 ## Contact Information
