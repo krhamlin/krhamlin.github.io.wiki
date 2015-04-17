@@ -45,3 +45,22 @@ Continue the `Collage` Wiki page started in class. Requirements are:
 * Collect 5+ videos from [SoundCloud](http://soundcloud.com). Provide URLs & also embed code
 
 * [See example from Class](https://github.com/ewuweblab/ewuweblab.github.io/wiki/Collage-(Sample))
+
+# AS #3
+
+## TreeHouse
+1. Complete the TreeHouse courses listed below
+* [Aesthetic Foundations](http://teamtreehouse.com/library/aesthetic-foundations)
+* [Design Foundations](http://teamtreehouse.com/library/design-foundations)
+2. Upload screenshots of the course banner - for each course - showing completed achievements. [See example screenshot of course banner](http://bit.ly/1FD479p)
+
+
+## Webflow
+
+1. Watch and follow along with [Webflow Tutorials: Navigation & Typography](http://tutorials.webflow.com/)
+* Links
+* Navbar
+* Styling Fonts
+* Adding Fonts
+2. Create new -OR- contineue existing Webflow site. Pick any content. Have fun. Experiment.
+3. Sumbit URL to your sample site "Built with Webflow"
