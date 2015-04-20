@@ -49,3 +49,5 @@
 * ![Robin Chinchilla](http://www.quirkbooks.com/sites/default/files/editor_uploads/original/chinchilla%20robin.jpg)
 
 * ![Chinchilla Love](https://withloveandchinchillas.files.wordpress.com/2013/10/chinchilla-love-jpg1.jpg?w=560)
+
+* ![Dancer](http://newjerseysgottalent.com/wp-content/uploads/2014/04/dance_1.jpg)
