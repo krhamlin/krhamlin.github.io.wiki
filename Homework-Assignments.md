@@ -64,3 +64,21 @@ Continue the `Collage` Wiki page started in class. Requirements are:
 * Adding Fonts
 2. Create new -OR- contineue existing Webflow site. Pick any content. Have fun. Experiment.
 3. Sumbit URL to your sample site "Built with Webflow"
+
+# AS #4
+
+## TreeHouse
+1. Complete the TreeHouse courses listed below
+* [CSS Basics](http://teamtreehouse.com/library/css-basics)
+2. Upload screenshots of the course banner - for each course - showing completed achievements. [See example screenshot of course banner](http://bit.ly/1FD479p)
+
+
+## Webflow
+
+1. Watch and follow along with [Webflow Tutorials: Media & Publishing](http://tutorials.webflow.com/)
+* Images
+* Social Media
+* Publishing
+* SEO
+2. Create new -OR- contineue existing Webflow site. Pick any content. Have fun. Experiment.
+3. Sumbit URL to your sample site "Built with Webflow"
